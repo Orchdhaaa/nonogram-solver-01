@@ -29,8 +29,8 @@ const FILLED = 1;
 // Deterministic search budget, counted in backtracking nodes over the whole
 // set. Calibrated so the practice set finishes far inside the 60 s wall
 // while a harder final set still degrades to valid partial answers.
-const NODE_BUDGET_TOTAL = 4000;
-const NODE_BUDGET_PER_PUZZLE = 1200;
+const NODE_BUDGET_TOTAL = 2500;
+const NODE_BUDGET_PER_PUZZLE = 1000;
 // A line with more placements than this is not used as a branching line.
 const PLACEMENT_CAP = 2048;
 // Whole-line branching only up to this many placements; above it, branch

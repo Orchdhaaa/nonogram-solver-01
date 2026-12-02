@@ -24,7 +24,7 @@ No dependencies, Node 22, built-ins only.
 
 ## Practice-set result
 
-500,000 / 1,000,000 on the kit practice set (5 of 10 puzzles solved exactly), versus the house baseline line-guess 1.0.0 at 200,000. Total wall time about 7 seconds locally, outputs byte-identical across runs.
+500,000 / 1,000,000 on the kit practice set (5 of 10 puzzles solved exactly), versus the house baseline line-guess 1.0.0 at 200,000. Total wall time about 11 seconds locally, outputs byte-identical across runs.
 
 ---
 
